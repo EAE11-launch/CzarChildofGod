@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Czar's discipleship timeline and lessons. Track your progress.">
+  <title>My Journey — Czar's Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=6">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Home"><span class="logo-icon" aria-hidden="true">✝</span><span>Czar's Journey</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">Menu</button>
+      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about-jesus.html">About Jesus</a>
+        <a href="gospel.html">The Gospel</a>
+        <a href="my-journey.html" class="active" aria-current="page">My Journey</a>
+        <a href="bible-reading.html">Bible Reading</a>
+        <a href="memory-verses.html">Memory Verses</a>
+        <a href="prayer-room.html">Prayer Room</a>
+        <a href="art-with-god.html">Art with God</a>
+        <a href="reflection-journal.html">Journal</a>
+        <a href="questions.html">Questions</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="fruits.html">Fruits</a>
+        <a href="armor.html">Armor</a>
+        <a href="heroes.html">Heroes</a>
+        <a href="prayer-list.html">Prayer List</a>
+        <a href="encouragement.html">Encouragement</a>
+      </nav>
+      <div class="controls" role="group" aria-label="Display settings">
+        <button class="control-btn" id="font-down" aria-label="Decrease font size">A−</button>
+        <button class="control-btn" id="font-up" aria-label="Increase font size">A+</button>
+        <button class="control-btn" id="theme-toggle" aria-label="Switch to dark mode">🌙</button>
+        <button class="control-btn" id="reading-toggle" aria-label="Toggle reading mode" aria-pressed="false">📖</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="main-content" role="main">
+    <div class="container">
+      <h1>My Journey</h1>
+      <p>Check off each lesson when you finish it. There is no rush.</p>
+
+      <section class="card" aria-labelledby="prog-heading">
+        <h2 id="prog-heading">Your Progress</h2>
+        <div class="progress-bar-container" role="progressbar" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar" data-progress></div>
+        </div>
+        <p class="progress-text" data-progress-text>0 of 5 lessons completed (0%)</p>
+      </section>
+
+      <div class="timeline" role="list">
+        <article class="timeline-item" role="listitem">
+          <h3>Lesson 1 — Who Is Jesus?</h3>
+          <p>Learn that Jesus is God's Son who loves you.</p>
+          <p>Read the About Jesus page. Think about one thing that stands out.</p>
+          <div class="check-item">
+            <input type="checkbox" id="lesson1" data-lesson aria-label="Mark Lesson 1 complete">
+            <label for="lesson1">I finished Lesson 1</label>
+          </div>
+        </article>
+
+        <article class="timeline-item" role="listitem">
+          <h3>Lesson 2 — The Good News</h3>
+          <p>Understand the Gospel: Creation, Sin, Cross, Resurrection, Faith, Grace, New Life.</p>
+          <p>Read The Gospel page slowly. Answer one reflection question.</p>
+          <div class="check-item">
+            <input type="checkbox" id="lesson2" data-lesson aria-label="Mark Lesson 2 complete">
+            <label for="lesson2">I finished Lesson 2</label>
+          </div>
+        </article>
+
+        <article class="timeline-item" role="listitem">
+          <h3>Lesson 3 — Talking to God</h3>
+          <p>Practice simple prayer. Use the Prayer Room.</p>
+          <p>Try one guided prayer. Write one sentence in your Journal.</p>
+          <div class="check-item">
+            <input type="checkbox" id="lesson3" data-lesson aria-label="Mark Lesson 3 complete">
+            <label for="lesson3">I finished Lesson 3</label>
+          </div>
+        </article>
+
+        <article class="timeline-item" role="listitem">
+          <h3>Lesson 4 — Living with Jesus</h3>
+          <p>Learn about the Fruits of the Spirit and the Armor of God.</p>
+          <p>Visit those pages. Pick one fruit or one piece of armor to remember this week.</p>
+          <div class="check-item">
+            <input type="checkbox" id="lesson4" data-lesson aria-label="Mark Lesson 4 complete">
+            <label for="lesson4">I finished Lesson 4</label>
+          </div>
+        </article>
+
+        <article class="timeline-item" role="listitem">
+          <h3>Lesson 5 — Sharing & Creating</h3>
+          <p>Create art about a Bible story. Memorize one verse.</p>
+          <p>Use Art with God and Memory Verses. Celebrate how far you have come!</p>
+          <div class="check-item">
+            <input type="checkbox" id="lesson5" data-lesson aria-label="Mark Lesson 5 complete">
+            <label for="lesson5">I finished Lesson 5</label>
+          </div>
+        </article>
+      </div>
+
+      <p class="text-center mt-3">
+        <a href="bible-reading.html" class="btn">Go to Bible Reading →</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>Made with care for Czar · Jesus walks with you</p>
+  </footer>
+  <div id="confetti-container" aria-hidden="true"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

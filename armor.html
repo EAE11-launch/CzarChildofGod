@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive Armor of God for Czar.">
+  <title>Armor of God — Czar's Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=6">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Home"><span class="logo-icon" aria-hidden="true">✝</span><span>Czar's Journey</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">Menu</button>
+      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about-jesus.html">About Jesus</a>
+        <a href="gospel.html">The Gospel</a>
+        <a href="my-journey.html">My Journey</a>
+        <a href="bible-reading.html">Bible Reading</a>
+        <a href="memory-verses.html">Memory Verses</a>
+        <a href="prayer-room.html">Prayer Room</a>
+        <a href="art-with-god.html">Art with God</a>
+        <a href="reflection-journal.html">Journal</a>
+        <a href="questions.html">Questions</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="fruits.html">Fruits</a>
+        <a href="armor.html" class="active" aria-current="page">Armor</a>
+        <a href="heroes.html">Heroes</a>
+        <a href="prayer-list.html">Prayer List</a>
+        <a href="encouragement.html">Encouragement</a>
+      </nav>
+      <div class="controls" role="group" aria-label="Display settings">
+        <button class="control-btn" id="font-down" aria-label="Decrease font size">A−</button>
+        <button class="control-btn" id="font-up" aria-label="Increase font size">A+</button>
+        <button class="control-btn" id="theme-toggle" aria-label="Switch to dark mode">🌙</button>
+        <button class="control-btn" id="reading-toggle" aria-label="Toggle reading mode" aria-pressed="false">📖</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="main-content" role="main">
+    <div class="container">
+      <h1>Armor of God</h1>
+      <p>God gives us spiritual armor to stand strong. Click each piece. (Ephesians 6:10–18)</p>
+
+      <div class="armor-figure" role="group" aria-label="Armor pieces">
+        <button type="button" class="armor-part" data-armor="helmet" aria-label="Helmet of Salvation">🪖 Helmet of Salvation</button>
+        <button type="button" class="armor-part" data-armor="breastplate" aria-label="Breastplate of Righteousness">🛡️ Breastplate of Righteousness</button>
+        <button type="button" class="armor-part" data-armor="belt" aria-label="Belt of Truth">🎗️ Belt of Truth</button>
+        <button type="button" class="armor-part" data-armor="shoes" aria-label="Shoes of Peace">👟 Shoes of the Gospel of Peace</button>
+        <button type="button" class="armor-part" data-armor="shield" aria-label="Shield of Faith">🛡️ Shield of Faith</button>
+        <button type="button" class="armor-part" data-armor="sword" aria-label="Sword of the Spirit">⚔️ Sword of the Spirit</button>
+      </div>
+
+      <div class="armor-detail" id="armor-helmet">
+        <h3>Helmet of Salvation</h3>
+        <p>Protects your mind. You belong to Jesus. Nothing can take that away.</p>
+        <div class="verse-box"><p>"Take the helmet of salvation."</p><span class="verse-ref">— Ephesians 6:17</span></div>
+      </div>
+      <div class="armor-detail" id="armor-breastplate">
+        <h3>Breastplate of Righteousness</h3>
+        <p>Guards your heart. Jesus makes you right with God. Live in a way that honors Him.</p>
+        <div class="verse-box"><p>"With the breastplate of righteousness in place."</p><span class="verse-ref">— Ephesians 6:14</span></div>
+      </div>
+      <div class="armor-detail" id="armor-belt">
+        <h3>Belt of Truth</h3>
+        <p>Holds everything together. God's truth helps you know what is real and good.</p>
+        <div class="verse-box"><p>"Stand firm then, with the belt of truth buckled around your waist."</p><span class="verse-ref">— Ephesians 6:14</span></div>
+      </div>
+      <div class="armor-detail" id="armor-shoes">
+        <h3>Shoes of the Gospel of Peace</h3>
+        <p>Ready to go. You can walk in peace and share the good news of Jesus.</p>
+        <div class="verse-box"><p>"With your feet fitted with the readiness that comes from the gospel of peace."</p><span class="verse-ref">— Ephesians 6:15</span></div>
+      </div>
+      <div class="armor-detail" id="armor-shield">
+        <h3>Shield of Faith</h3>
+        <p>Blocks attacks. Trusting God stops the lies and fears that try to hurt you.</p>
+        <div class="verse-box"><p>"Take up the shield of faith, with which you can extinguish all the flaming arrows of the evil one."</p><span class="verse-ref">— Ephesians 6:16</span></div>
+      </div>
+      <div class="armor-detail" id="armor-sword">
+        <h3>Sword of the Spirit</h3>
+        <p>God's Word. The Bible is your weapon of truth. Knowing Scripture helps you stand firm.</p>
+        <div class="verse-box"><p>"The sword of the Spirit, which is the word of God."</p><span class="verse-ref">— Ephesians 6:17</span></div>
+      </div>
+
+      <p class="text-center mt-3">
+        <a href="heroes.html" class="btn">Next: Heroes of Faith →</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>Made with care for Czar · Jesus walks with you</p>
+  </footer>
+  <div id="confetti-container" aria-hidden="true"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

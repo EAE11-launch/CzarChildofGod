@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Art prompts and gallery for Czar to create with God.">
+  <title>Art with God — Czar's Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=6">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Home"><span class="logo-icon" aria-hidden="true">✝</span><span>Czar's Journey</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">Menu</button>
+      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about-jesus.html">About Jesus</a>
+        <a href="gospel.html">The Gospel</a>
+        <a href="my-journey.html">My Journey</a>
+        <a href="bible-reading.html">Bible Reading</a>
+        <a href="memory-verses.html">Memory Verses</a>
+        <a href="prayer-room.html">Prayer Room</a>
+        <a href="art-with-god.html" class="active" aria-current="page">Art with God</a>
+        <a href="reflection-journal.html">Journal</a>
+        <a href="questions.html">Questions</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="fruits.html">Fruits</a>
+        <a href="armor.html">Armor</a>
+        <a href="heroes.html">Heroes</a>
+        <a href="prayer-list.html">Prayer List</a>
+        <a href="encouragement.html">Encouragement</a>
+      </nav>
+      <div class="controls" role="group" aria-label="Display settings">
+        <button class="control-btn" id="font-down" aria-label="Decrease font size">A−</button>
+        <button class="control-btn" id="font-up" aria-label="Increase font size">A+</button>
+        <button class="control-btn" id="theme-toggle" aria-label="Switch to dark mode">🌙</button>
+        <button class="control-btn" id="reading-toggle" aria-label="Toggle reading mode" aria-pressed="false">📖</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="main-content" role="main">
+    <div class="container">
+      <h1>Art with God</h1>
+      <p>God made you creative. Use art to think about Him.</p>
+
+      <section class="card" aria-labelledby="prompts-heading">
+        <h2 id="prompts-heading">Drawing Prompts</h2>
+        <ul style="list-style:none;padding:0;">
+          <li class="check-item" style="cursor:default;">🎨 Draw your favorite Bible story.</li>
+          <li class="check-item" style="cursor:default;">☁️ Draw what heaven might look like.</li>
+          <li class="check-item" style="cursor:default;">🌊 Draw Jesus calming the storm.</li>
+          <li class="check-item" style="cursor:default;">🌳 Draw God's creation — something beautiful you see.</li>
+          <li class="check-item" style="cursor:default;">✝️ Draw the cross and the empty tomb.</li>
+          <li class="check-item" style="cursor:default;">🐑 Draw Jesus as the Good Shepherd.</li>
+        </ul>
+      </section>
+
+      <section class="card" aria-labelledby="upload-heading">
+        <h2 id="upload-heading">Add Your Artwork</h2>
+        <p>You can note the name of a drawing you made. (Files stay on your device; we only save the name here.)</p>
+        <div class="form-group">
+          <label for="art-name-input">Artwork name</label>
+          <input type="text" id="art-name-input" placeholder="e.g. Jesus and the storm">
+        </div>
+        <button type="button" class="btn btn-secondary" id="art-add-name">Add to Gallery</button>
+        <div class="mt-2">
+          <label for="art-upload" class="btn btn-outline" style="display:inline-flex;cursor:pointer;">
+            Or choose a file (name only saved)
+            <input type="file" id="art-upload" accept="image/*" class="sr-only" aria-label="Choose image file">
+          </label>
+        </div>
+      </section>
+
+      <section aria-labelledby="gallery-heading">
+        <h2 id="gallery-heading" class="section-title">
+          <span class="section-icon" aria-hidden="true">🖼️</span>
+          My Gallery
+        </h2>
+        <div class="gallery" id="art-gallery" role="list">
+          <!-- filled by JS -->
+        </div>
+      </section>
+
+      <p class="text-center mt-3">
+        <a href="reflection-journal.html" class="btn">Next: Journal →</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>Made with care for Czar · Jesus walks with you</p>
+  </footer>
+  <div id="confetti-container" aria-hidden="true"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

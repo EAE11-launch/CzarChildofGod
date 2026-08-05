@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gentle Bible quiz for Czar — no timer, no shame.">
+  <title>Fun Bible Quiz — Czar's Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=6">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Home"><span class="logo-icon" aria-hidden="true">✝</span><span>Czar's Journey</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">Menu</button>
+      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about-jesus.html">About Jesus</a>
+        <a href="gospel.html">The Gospel</a>
+        <a href="my-journey.html">My Journey</a>
+        <a href="bible-reading.html">Bible Reading</a>
+        <a href="memory-verses.html">Memory Verses</a>
+        <a href="prayer-room.html">Prayer Room</a>
+        <a href="art-with-god.html">Art with God</a>
+        <a href="reflection-journal.html">Journal</a>
+        <a href="questions.html">Questions</a>
+        <a href="quiz.html" class="active" aria-current="page">Quiz</a>
+        <a href="fruits.html">Fruits</a>
+        <a href="armor.html">Armor</a>
+        <a href="heroes.html">Heroes</a>
+        <a href="prayer-list.html">Prayer List</a>
+        <a href="encouragement.html">Encouragement</a>
+      </nav>
+      <div class="controls" role="group" aria-label="Display settings">
+        <button class="control-btn" id="font-down" aria-label="Decrease font size">A−</button>
+        <button class="control-btn" id="font-up" aria-label="Increase font size">A+</button>
+        <button class="control-btn" id="theme-toggle" aria-label="Switch to dark mode">🌙</button>
+        <button class="control-btn" id="reading-toggle" aria-label="Toggle reading mode" aria-pressed="false">📖</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="main-content" role="main">
+    <div class="container">
+      <h1>Fun Bible Quiz</h1>
+      <p>No timer. No score pressure. Every answer helps you learn.</p>
+
+      <section class="card quiz-question" aria-labelledby="q1">
+        <h2 id="q1">1. Who is Jesus?</h2>
+        <button type="button" class="quiz-option" data-correct="false">A teacher only</button>
+        <button type="button" class="quiz-option" data-correct="true">The Son of God</button>
+        <button type="button" class="quiz-option" data-correct="false">Just a prophet</button>
+        <div class="quiz-feedback" style="display:none;"></div>
+      </section>
+
+      <section class="card quiz-question" aria-labelledby="q2">
+        <h2 id="q2">2. Why did Jesus come to earth?</h2>
+        <button type="button" class="quiz-option" data-correct="false">To be famous</button>
+        <button type="button" class="quiz-option" data-correct="true">To seek and save the lost</button>
+        <button type="button" class="quiz-option" data-correct="false">To rule as a king on earth right away</button>
+        <div class="quiz-feedback" style="display:none;"></div>
+      </section>
+
+      <section class="card quiz-question" aria-labelledby="q3">
+        <h2 id="q3">3. What happened on the third day after Jesus died?</h2>
+        <button type="button" class="quiz-option" data-correct="true">He rose from the dead</button>
+        <button type="button" class="quiz-option" data-correct="false">He stayed in the tomb</button>
+        <button type="button" class="quiz-option" data-correct="false">His friends forgot Him</button>
+        <div class="quiz-feedback" style="display:none;"></div>
+      </section>
+
+      <section class="card quiz-question" aria-labelledby="q4">
+        <h2 id="q4">4. How are we saved?</h2>
+        <button type="button" class="quiz-option" data-correct="false">By being good enough</button>
+        <button type="button" class="quiz-option" data-correct="true">By grace through faith in Jesus</button>
+        <button type="button" class="quiz-option" data-correct="false">By doing many good works alone</button>
+        <div class="quiz-feedback" style="display:none;"></div>
+      </section>
+
+      <section class="card quiz-question" aria-labelledby="q5">
+        <h2 id="q5">5. What does "The Lord is my shepherd" mean?</h2>
+        <button type="button" class="quiz-option" data-correct="false">God is far away</button>
+        <button type="button" class="quiz-option" data-correct="true">God cares for me and guides me</button>
+        <button type="button" class="quiz-option" data-correct="false">I have to take care of myself</button>
+        <div class="quiz-feedback" style="display:none;"></div>
+      </section>
+
+      <p class="text-center mt-3">
+        <a href="fruits.html" class="btn">Next: Fruits of the Spirit →</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>Made with care for Czar · Jesus walks with you</p>
+  </footer>
+  <div id="confetti-container" aria-hidden="true"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

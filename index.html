@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Czar's personal discipleship journey with Jesus. A peaceful, autism-friendly space to learn about God.">
+  <title>Home — Czar's Journey with Jesus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=6">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Home">
+        <span class="logo-icon" aria-hidden="true">✝</span>
+        <span>Czar's Journey</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">Menu</button>
+      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Main">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="about-jesus.html">About Jesus</a>
+        <a href="gospel.html">The Gospel</a>
+        <a href="my-journey.html">My Journey</a>
+        <a href="bible-reading.html">Bible Reading</a>
+        <a href="memory-verses.html">Memory Verses</a>
+        <a href="prayer-room.html">Prayer Room</a>
+        <a href="art-with-god.html">Art with God</a>
+        <a href="reflection-journal.html">Journal</a>
+        <a href="questions.html">Questions</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="fruits.html">Fruits</a>
+        <a href="armor.html">Armor</a>
+        <a href="heroes.html">Heroes</a>
+        <a href="prayer-list.html">Prayer List</a>
+        <a href="encouragement.html">Encouragement</a>
+      </nav>
+      <div class="controls" role="group" aria-label="Display settings">
+        <button class="control-btn" id="font-down" aria-label="Decrease font size">A−</button>
+        <button class="control-btn" id="font-up" aria-label="Increase font size">A+</button>
+        <button class="control-btn" id="theme-toggle" aria-label="Switch to dark mode">🌙</button>
+        <button class="control-btn" id="reading-toggle" aria-label="Toggle reading mode" aria-pressed="false">📖</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="main-content" role="main">
+    <div class="container">
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="welcome-heading">
+        <div class="hero-illustration" aria-hidden="true">🕊️</div>
+        <h1 id="welcome-heading">Welcome, Czar</h1>
+        <p>
+          This journey is about discovering Jesus one step at a time.<br>
+          There is no rush.<br>
+          God walks with you every day.
+        </p>
+        <a href="my-journey.html" class="btn btn-large" aria-label="Continue your discipleship journey">
+          Continue Journey →
+        </a>
+      </section>
+
+      <!-- Progress -->
+      <section class="card" aria-labelledby="progress-heading">
+        <h2 id="progress-heading" class="section-title">
+          <span class="section-icon" aria-hidden="true">🌱</span>
+          Journey Progress
+        </h2>
+        <div class="progress-bar-container" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Lessons completed">
+          <div class="progress-bar" data-progress></div>
+        </div>
+        <p class="progress-text" data-progress-text>0 of 5 lessons completed (0%)</p>
+      </section>
+
+      <!-- Verse of the Week -->
+      <section class="card" aria-labelledby="verse-heading">
+        <h2 id="verse-heading" class="section-title">
+          <span class="section-icon" aria-hidden="true">📖</span>
+          Verse of the Week
+        </h2>
+        <div class="verse-box" id="verse-of-week">
+          Loading verse...
+        </div>
+      </section>
+
+      <!-- Today's Encouragement -->
+      <section class="card" aria-labelledby="encourage-heading">
+        <h2 id="encourage-heading" class="section-title">
+          <span class="section-icon" aria-hidden="true">💛</span>
+          Today's Encouragement
+        </h2>
+        <p id="today-encouragement">God loves you just as you are. Take one small step today.</p>
+      </section>
+
+      <!-- Quick links -->
+      <section aria-labelledby="explore-heading">
+        <h2 id="explore-heading" class="section-title">
+          <span class="section-icon" aria-hidden="true">🗺️</span>
+          Explore
+        </h2>
+        <div class="card-grid">
+          <a href="about-jesus.html" class="card" style="text-decoration:none;color:inherit;">
+            <div class="illustration-sm" aria-hidden="true">✝️</div>
+            <h3>About Jesus</h3>
+            <p>Who is Jesus and why does He love you?</p>
+          </a>
+          <a href="gospel.html" class="card" style="text-decoration:none;color:inherit;">
+            <div class="illustration-sm" aria-hidden="true">🌍</div>
+            <h3>The Gospel</h3>
+            <p>The good news of creation, the cross, and new life.</p>
+          </a>
+          <a href="prayer-room.html" class="card" style="text-decoration:none;color:inherit;">
+            <div class="illustration-sm" aria-hidden="true">🙏</div>
+            <h3>Prayer Room</h3>
+            <p>Talk to God in simple, gentle ways.</p>
+          </a>
+          <a href="art-with-god.html" class="card" style="text-decoration:none;color:inherit;">
+            <div class="illustration-sm" aria-hidden="true">🎨</div>
+            <h3>Art with God</h3>
+            <p>Create and share drawings of Bible stories.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Discipler access (casual privacy) -->
+      <section class="card mt-3" aria-labelledby="discipler-heading">
+        <h2 id="discipler-heading" class="section-title">
+          <span class="section-icon" aria-hidden="true">🔒</span>
+          For My Discipler
+        </h2>
+        <p>Enter the password to open the discipler tools.</p>
+        <div class="form-group">
+          <label for="discipler-pass" class="sr-only">Password</label>
+          <input type="password" id="discipler-pass" placeholder="Password" autocomplete="off">
+        </div>
+        <button type="button" class="btn" id="discipler-login">Open</button>
+
+        <div class="discipler-panel" id="discipler-panel" aria-label="Discipler tools">
+          <h3>Discipler Tools</h3>
+          <p>Changes are stored in this browser only (LocalStorage).</p>
+
+          <div class="form-group">
+            <label for="disc-note">Personalized encouragement for Czar (shows on Home)</label>
+            <textarea id="disc-note" rows="3" placeholder="Write a short note of encouragement..."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="disc-question">Reflection question for next time</label>
+            <input type="text" id="disc-question" placeholder="e.g. What does God's love mean to you this week?">
+          </div>
+          <div class="form-group">
+            <label for="disc-sessions">In-person sessions completed (notes)</label>
+            <textarea id="disc-sessions" rows="2" placeholder="e.g. Session 1: Introduced the Gospel..."></textarea>
+          </div>
+          <button type="button" class="btn btn-secondary" id="discipler-save">Save Changes</button>
+          <!-- Future: add new lessons, update questions here -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>Made with care for Czar · Jesus walks with you</p>
+    <p>Open this site offline anytime by opening index.html</p>
+  </footer>
+
+  <div id="confetti-container" aria-hidden="true"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

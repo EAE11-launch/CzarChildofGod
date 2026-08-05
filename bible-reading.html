@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive 4-week Bible reading plan for Czar.">
+  <title>Bible Reading — Czar's Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=6">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Home"><span class="logo-icon" aria-hidden="true">✝</span><span>Czar's Journey</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">Menu</button>
+      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about-jesus.html">About Jesus</a>
+        <a href="gospel.html">The Gospel</a>
+        <a href="my-journey.html">My Journey</a>
+        <a href="bible-reading.html" class="active" aria-current="page">Bible Reading</a>
+        <a href="memory-verses.html">Memory Verses</a>
+        <a href="prayer-room.html">Prayer Room</a>
+        <a href="art-with-god.html">Art with God</a>
+        <a href="reflection-journal.html">Journal</a>
+        <a href="questions.html">Questions</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="fruits.html">Fruits</a>
+        <a href="armor.html">Armor</a>
+        <a href="heroes.html">Heroes</a>
+        <a href="prayer-list.html">Prayer List</a>
+        <a href="encouragement.html">Encouragement</a>
+      </nav>
+      <div class="controls" role="group" aria-label="Display settings">
+        <button class="control-btn" id="font-down" aria-label="Decrease font size">A−</button>
+        <button class="control-btn" id="font-up" aria-label="Increase font size">A+</button>
+        <button class="control-btn" id="theme-toggle" aria-label="Switch to dark mode">🌙</button>
+        <button class="control-btn" id="reading-toggle" aria-label="Toggle reading mode" aria-pressed="false">📖</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="main-content" role="main">
+    <div class="container">
+      <h1>Bible Reading Plan</h1>
+      <p>Four weeks. Short readings. One day at a time.</p>
+
+      <section class="card">
+        <h2>Overall Progress</h2>
+        <div class="progress-bar-container">
+          <div class="progress-bar" data-bible-progress></div>
+        </div>
+        <p class="progress-text" data-bible-progress-text>0 of 12 readings complete</p>
+      </section>
+
+      <!-- Week 1 -->
+      <h2 class="mt-3">Week 1 — God's Love</h2>
+      <div class="check-item" data-bible-id="w1d1">
+        <input type="checkbox" id="w1d1" aria-label="Mark Week 1 Day 1 complete">
+        <label for="w1d1">
+          <strong>Day 1:</strong> John 3:16 — God loved the world so much He gave His Son.<br>
+          <em>Simple:</em> God loves you. Jesus came because of that love.<br>
+          <em>Reflect:</em> How does it feel to be loved by God?<br>
+          <em>Pray:</em> "Thank You, God, for loving me."
+        </label>
+      </div>
+      <div class="check-item" data-bible-id="w1d2">
+        <input type="checkbox" id="w1d2" aria-label="Mark Week 1 Day 2 complete">
+        <label for="w1d2">
+          <strong>Day 2:</strong> Psalm 23:1 — The Lord is my shepherd.<br>
+          <em>Simple:</em> God takes care of you like a good shepherd.<br>
+          <em>Reflect:</em> When do you need God's care?<br>
+          <em>Pray:</em> "Lord, help me trust You today."
+        </label>
+      </div>
+      <div class="check-item" data-bible-id="w1d3">
+        <input type="checkbox" id="w1d3" aria-label="Mark Week 1 Day 3 complete">
+        <label for="w1d3">
+          <strong>Day 3:</strong> 1 John 4:19 — We love because He first loved us.<br>
+          <em>Simple:</em> God's love comes first. Then we can love others.<br>
+          <em>Reflect:</em> Who can you show kindness to?<br>
+          <em>Pray:</em> "Help me love others like You love me."
+        </label>
+      </div>
+
+      <!-- Week 2 -->
+      <h2 class="mt-3">Week 2 — Jesus</h2>
+      <div class="check-item" data-bible-id="w2d1">
+        <input type="checkbox" id="w2d1" aria-label="Mark Week 2 Day 1 complete">
+        <label for="w2d1">
+          <strong>Day 1:</strong> John 14:6 — Jesus is the way, the truth, and the life.<br>
+          <em>Simple:</em> Jesus is the way to God.<br>
+          <em>Reflect:</em> What does "the way" mean to you?<br>
+          <em>Pray:</em> "Jesus, lead me closer to You."
+        </label>
+      </div>
+      <div class="check-item" data-bible-id="w2d2">
+        <input type="checkbox" id="w2d2" aria-label="Mark Week 2 Day 2 complete">
+        <label for="w2d2">
+          <strong>Day 2:</strong> Matthew 11:28 — Come to Me, all who are weary.<br>
+          <em>Simple:</em> Jesus invites you to rest with Him.<br>
+          <em>Reflect:</em> What makes you tired or worried?<br>
+          <em>Pray:</em> "Jesus, I come to You for rest."
+        </label>
+      </div>
+      <div class="check-item" data-bible-id="w2d3">
+        <input type="checkbox" id="w2d3" aria-label="Mark Week 2 Day 3 complete">
+        <label for="w2d3">
+          <strong>Day 3:</strong> Luke 24:6 — He is not here; He has risen!<br>
+          <em>Simple:</em> Jesus is alive. He defeated death.<br>
+          <em>Reflect:</em> Why is the resurrection good news?<br>
+          <em>Pray:</em> "Thank You, Jesus, that You are alive."
+        </label>
+      </div>
+
+      <!-- Week 3 -->
+      <h2 class="mt-3">Week 3 — Faith & Grace</h2>
+      <div class="check-item" data-bible-id="w3d1">
+        <input type="checkbox" id="w3d1" aria-label="Mark Week 3 Day 1 complete">
+        <label for="w3d1">
+          <strong>Day 1:</strong> Ephesians 2:8–9 — Saved by grace through faith.<br>
+          <em>Simple:</em> Salvation is a gift. We receive it by trusting Jesus.<br>
+          <em>Reflect:</em> What is a gift you received that you did not earn?<br>
+          <em>Pray:</em> "Thank You for the gift of salvation."
+        </label>
+      </div>
+      <div class="check-item" data-bible-id="w3d2">
+        <input type="checkbox" id="w3d2" aria-label="Mark Week 3 Day 2 complete">
+        <label for="w3d2">
+          <strong>Day 2:</strong> Romans 5:8 — Christ died for us while we were still sinners.<br>
+          <em>Simple:</em> Jesus loved us even before we turned to Him.<br>
+          <em>Reflect:</em> How does that change how you see yourself?<br>
+          <em>Pray:</em> "Thank You for loving me first."
+        </label>
+      </div>
+      <div class="check-item" data-bible-id="w3d3">
+        <input type="checkbox" id="w3d3" aria-label="Mark Week 3 Day 3 complete">
+        <label for="w3d3">
+          <strong>Day 3:</strong> 2 Corinthians 5:17 — New creation in Christ.<br>
+          <em>Simple:</em> In Jesus you become new. The old is gone.<br>
+          <em>Reflect:</em> What new thing do you hope God grows in you?<br>
+          <em>Pray:</em> "Make me more like Jesus."
+        </label>
+      </div>
+
+      <!-- Week 4 -->
+      <h2 class="mt-3">Week 4 — Walking with God</h2>
+      <div class="check-item" data-bible-id="w4d1">
+        <input type="checkbox" id="w4d1" aria-label="Mark Week 4 Day 1 complete">
+        <label for="w4d1">
+          <strong>Day 1:</strong> Philippians 4:13 — I can do all this through Him who gives me strength.<br>
+          <em>Simple:</em> Jesus gives you strength for each day.<br>
+          <em>Reflect:</em> Where do you need strength today?<br>
+          <em>Pray:</em> "Give me Your strength, Jesus."
+        </label>
+      </div>
+      <div class="check-item" data-bible-id="w4d2">
+        <input type="checkbox" id="w4d2" aria-label="Mark Week 4 Day 2 complete">
+        <label for="w4d2">
+          <strong>Day 2:</strong> Galatians 5:22–23 — Fruit of the Spirit.<br>
+          <em>Simple:</em> The Holy Spirit grows love, joy, peace, and more in us.<br>
+          <em>Reflect:</em> Which fruit do you want to grow more of?<br>
+          <em>Pray:</em> "Holy Spirit, grow Your fruit in me."
+        </label>
+      </div>
+      <div class="check-item" data-bible-id="w4d3">
+        <input type="checkbox" id="w4d3" aria-label="Mark Week 4 Day 3 complete">
+        <label for="w4d3">
+          <strong>Day 3:</strong> Joshua 1:9 — Be strong and courageous. God is with you.<br>
+          <em>Simple:</em> God is with you wherever you go.<br>
+          <em>Reflect:</em> When do you need courage?<br>
+          <em>Pray:</em> "Help me be strong because You are with me."
+        </label>
+      </div>
+
+      <p class="text-center mt-3">
+        <a href="memory-verses.html" class="btn">Next: Memory Verses →</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>Made with care for Czar · Jesus walks with you</p>
+  </footer>
+  <div id="confetti-container" aria-hidden="true"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

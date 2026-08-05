@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gentle guided prayers for Czar's Prayer Room.">
+  <title>Prayer Room — Czar's Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=6">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Home"><span class="logo-icon" aria-hidden="true">✝</span><span>Czar's Journey</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">Menu</button>
+      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about-jesus.html">About Jesus</a>
+        <a href="gospel.html">The Gospel</a>
+        <a href="my-journey.html">My Journey</a>
+        <a href="bible-reading.html">Bible Reading</a>
+        <a href="memory-verses.html">Memory Verses</a>
+        <a href="prayer-room.html" class="active" aria-current="page">Prayer Room</a>
+        <a href="art-with-god.html">Art with God</a>
+        <a href="reflection-journal.html">Journal</a>
+        <a href="questions.html">Questions</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="fruits.html">Fruits</a>
+        <a href="armor.html">Armor</a>
+        <a href="heroes.html">Heroes</a>
+        <a href="prayer-list.html">Prayer List</a>
+        <a href="encouragement.html">Encouragement</a>
+      </nav>
+      <div class="controls" role="group" aria-label="Display settings">
+        <button class="control-btn" id="font-down" aria-label="Decrease font size">A−</button>
+        <button class="control-btn" id="font-up" aria-label="Increase font size">A+</button>
+        <button class="control-btn" id="theme-toggle" aria-label="Switch to dark mode">🌙</button>
+        <button class="control-btn" id="reading-toggle" aria-label="Toggle reading mode" aria-pressed="false">📖</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="main-content" role="main">
+    <div class="container">
+      <h1>Prayer Room</h1>
+      <p>A quiet place to talk with God. Choose how you feel.</p>
+
+      <div class="illustration" aria-hidden="true">🕊️ 🌿</div>
+
+      <div class="prayer-buttons" role="group" aria-label="Prayer choices">
+        <button type="button" class="prayer-btn" data-prayer="thanks" aria-label="Thank You God">
+          <span aria-hidden="true">🙌</span>
+          Thank You God
+        </button>
+        <button type="button" class="prayer-btn" data-prayer="help" aria-label="Help Me">
+          <span aria-hidden="true">🤲</span>
+          Help Me
+        </button>
+        <button type="button" class="prayer-btn" data-prayer="worried" aria-label="I'm Worried">
+          <span aria-hidden="true">💙</span>
+          I'm Worried
+        </button>
+        <button type="button" class="prayer-btn" data-prayer="happy" aria-label="I'm Happy">
+          <span aria-hidden="true">😊</span>
+          I'm Happy
+        </button>
+        <button type="button" class="prayer-btn" data-prayer="forgive" aria-label="Forgive Me">
+          <span aria-hidden="true">🤍</span>
+          Forgive Me
+        </button>
+      </div>
+
+      <div class="prayer-content" id="prayer-thanks" role="region" aria-live="polite">
+        <h3>Thank You God</h3>
+        <p>Dear God,</p>
+        <p>Thank You for this day.</p>
+        <p>Thank You for loving me.</p>
+        <p>Thank You for Jesus.</p>
+        <p>Thank You for the good things in my life.</p>
+        <p>Amen.</p>
+      </div>
+
+      <div class="prayer-content" id="prayer-help" role="region" aria-live="polite">
+        <h3>Help Me</h3>
+        <p>Dear God,</p>
+        <p>I need Your help today.</p>
+        <p>Please give me strength.</p>
+        <p>Please guide my steps.</p>
+        <p>I trust that You are with me.</p>
+        <p>Amen.</p>
+      </div>
+
+      <div class="prayer-content" id="prayer-worried" role="region" aria-live="polite">
+        <h3>I'm Worried</h3>
+        <p>Dear God,</p>
+        <p>I feel worried right now.</p>
+        <p>Please calm my heart.</p>
+        <p>Help me remember that You care for me.</p>
+        <p>I give my worries to You.</p>
+        <p>Amen.</p>
+      </div>
+
+      <div class="prayer-content" id="prayer-happy" role="region" aria-live="polite">
+        <h3>I'm Happy</h3>
+        <p>Dear God,</p>
+        <p>I feel happy today!</p>
+        <p>Thank You for this joy.</p>
+        <p>Help me share kindness with others.</p>
+        <p>You are so good.</p>
+        <p>Amen.</p>
+      </div>
+
+      <div class="prayer-content" id="prayer-forgive" role="region" aria-live="polite">
+        <h3>Forgive Me</h3>
+        <p>Dear God,</p>
+        <p>I am sorry for the things I have done wrong.</p>
+        <p>Please forgive me.</p>
+        <p>Help me turn back to You.</p>
+        <p>Thank You that Jesus paid for my sins.</p>
+        <p>Amen.</p>
+      </div>
+
+      <p class="text-center mt-3">
+        <a href="art-with-god.html" class="btn">Next: Art with God →</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>Made with care for Czar · Jesus walks with you</p>
+  </footer>
+  <div id="confetti-container" aria-hidden="true"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
